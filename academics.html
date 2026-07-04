@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Academics | DAGIN INTERNATIONAL SCHOOLS</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#321726,#5A264F,#B97A95);
+color:white;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 25px;
+background:rgba(50,23,38,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+}
+
+.logo{
+width:55px;
+height:55px;
+border-radius:50%;
+margin-right:12px;
+}
+
+.logo-area h2{
+font-size:18px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:18px;
+font-size:14px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD6E8;
+}
+
+/* BANNER */
+
+.banner{
+margin-top:130px;
+}
+
+.banner img{
+width:100%;
+height:300px;
+object-fit:cover;
+object-position:center;
+display:block;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:50px 20px;
+animation:fadeIn 1.2s ease;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:15px;
+color:#FFD6E8;
+}
+
+.hero p{
+font-size:18px;
+max-width:800px;
+margin:auto;
+line-height:1.8;
+}
+
+/* CARDS */
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,255,255,.12);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+margin-bottom:20px;
+color:#FFD6E8;
+}
+
+.card ul{
+padding-left:20px;
+line-height:2;
+}
+
+/* ACTIVITIES */
+
+.activities{
+margin-top:50px;
+background:rgba(255,255,255,.12);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.activities h2{
+color:#FFD6E8;
+margin-bottom:20px;
+text-align:center;
+}
+
+.activities ul{
+columns:2;
+line-height:2;
+padding-left:20px;
+}
+
+/* WHY CHOOSE US */
+
+.choose{
+margin-top:40px;
+background:rgba(255,255,255,.12);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.choose h2{
+color:#FFD6E8;
+margin-bottom:20px;
+text-align:center;
+}
+
+.choose ul{
+line-height:2;
+padding-left:20px;
+}
+
+/* BUTTON */
+
+.button{
+display:block;
+width:240px;
+margin:40px auto;
+text-align:center;
+padding:18px;
+background:#FFD6E8;
+color:#321726;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.3s;
+}
+
+.button:hover{
+background:#F8D7E6;
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,.2);
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+padding:15px;
+}
+
+.logo-area{
+margin-bottom:10px;
+}
+
+nav{
+text-align:center;
+}
+
+nav a{
+display:inline-block;
+margin:8px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.activities ul{
+columns:1;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-area">
+
+<img src="logo.png" class="logo">
+
+<h2>DAGIN INTERNATIONAL SCHOOLS</h2>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="academics.html">Academics</a>
+
+<a href="admissions.html">Admissions</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<div class="banner">
+
+<img src="logoo.jpeg" alt="Academics">
+
+</div>
+
+<section class="hero">
+
+<h1>Academics</h1>
+
+<p>
+
+At DAGIN INTERNATIONAL SCHOOLS, we provide a well-rounded education that develops academic excellence, creativity, discipline, and leadership in every child.
+
+</p>
+
+</section>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+
+<h2>Our Curriculum</h2>
+
+<ul>
+
+<li>English Language</li>
+
+<li>Mathematics</li>
+
+<li>Basic Science</li>
+
+<li>Computer studies</li>
+
+<li>Social Studies</li>
+
+<li>Civic Education</li>
+
+<li>Creative Arts</li>
+
+<li>Physical & Health Education</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Learning Methods</h2>
+
+<ul>
+
+<li>Interactive Learning</li>
+
+<li>Smart Classrooms</li>
+
+<li>Practical Activities</li>
+
+<li>Reading Culture</li>
+
+<li>Group Discussions</li>
+
+<li>Creative Projects</li>
+
+<li>Continuous Assessment</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="activities">
+
+<h2>Co-Curricular Activities</h2>
+
+<ul>
+
+<li>Football</li>
+
+<li>Music</li>
+
+<li>Arts & Crafts</li>
+
+<li>Reading Club</li>
+
+<li>Debate Club</li>
+
+<li>Cultural Dance</li>
+
+</ul>
+
+</div>
+
+<div class="choose">
+
+<h2>Why Choose Us?</h2>
+
+<ul>
+
+<li>Qualified & Caring Teachers</li>
+
+<li>Modern Learning Facilities</li>
+
+<li>Safe School Environment</li>
+
+<li>Academic Excellence</li>
+
+<li>Moral & Character Development</li>
+
+<li>ICT-Based Learning</li>
+
+</ul>
+
+</div>
+
+<a href="gallery.html" class=

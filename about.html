@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | DAGIN INTERNATIONAL SCHOOLS</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#321726,#5A264F,#B97A95);
+    color:white;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:rgba(50,23,38,.92);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    margin-right:12px;
+}
+
+.logo-area h2{
+    font-size:20px;
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD6E8;
+}
+
+/* ================= BANNER ================= */
+
+.banner{
+    margin-top:150px;
+}
+
+.banner img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    object-fit:cover;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    text-align:center;
+    padding:50px 25px;
+    animation:fadeIn 1.2s ease;
+}
+
+.hero h1{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+    background:linear-gradient(to right,#FFFFFF,#F8D7E6,#FFD6E8);
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+}
+
+/* ================= CARDS ================= */
+
+.section{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(8px);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    color:#FFD6E8;
+
+    margin-bottom:15px;
+
+    font-size:25px;
+
+}
+
+.card p{
+
+    line-height:1.8;
+
+}
+
+/* ================= VALUES ================= */
+
+.values{
+
+    margin-top:60px;
+
+    text-align:center;
+
+}
+
+.values h2{
+
+    margin-bottom:20px;
+
+    font-size:35px;
+
+}
+
+.values ul{
+
+    list-style:none;
+
+}
+
+.values li{
+
+    margin:15px 0;
+
+    font-size:20px;
+
+}
+
+/* ================= BUTTON ================= */
+
+.button{
+
+    display:inline-block;
+
+    margin-top:45px;
+
+    padding:18px 45px;
+
+    background:#F8D7E6;
+
+    color:#321726;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.button:hover{
+
+    background:#E8B7CC;
+
+    transform:scale(1.05);
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    margin-top:90px;
+
+    background:rgba(0,0,0,.25);
+
+    text-align:center;
+
+    padding:35px;
+
+    font-size:16px;
+
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+padding:15px;
+
+}
+
+.logo-area{
+
+margin-bottom:15px;
+
+}
+
+nav{
+
+text-align:center;
+
+}
+
+nav a{
+
+display:inline-block;
+
+margin:8px;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.banner img{
+
+height:220px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-area">
+
+<img src="logo.png" class="logo" alt="School Logo">
+
+<h2>DAGIN INTERNATIONAL SCHOOLS</h2>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="academics.html">Academics</a>
+
+<a href="admissions.html">Admissions</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<div class="banner">
+
+<img src="logo.jpeg" alt="School Banner">
+
+</div>
+
+<section class="hero">
+
+<h1>About Us</h1>
+
+<p>
+
+Welcome to <strong>DAGIN INTERNATIONAL SCHOOLS</strong>. We are committed to raising confident, disciplined, creative, and academically excellent pupils. Our learning environment is safe, caring, and inspiring, where every child is encouraged to grow intellectually, morally, socially, and spiritually.
+
+</p>
+
+</section>
+
+<section class="section">
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Our Mission</h3>
+
+<p>
+
+To provide quality education in a nurturing environment where every child is inspired to discover, develop, and achieve their full potential while building strong moral values.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Our Vision</h3>
+
+<p>
+
+To become one of Nigeria's leading primary schools, recognized for academic excellence, discipline, innovation, and the development of future leaders.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="values">
+
+<h2>Our Core Values</h2>
+
+<ul>
+
+<li>Excellence</li>
+
+<li>Respect</li>
+
+<li>Discipline</li>
+
+<li>Innovation</li>
+
+<li>Integrity</li>
+
+<li>Moral Values</li>
+
+</ul>
+
+<a href="admissions.html" class="button">
+
+Proceed to Admissions →
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>DAGIN INTERNATIONAL SCHOOLS</h3>
+
+<br>
+
+Knowledge Applied Is Power
+
+<br><br>
+
+© 2026 All Rights Reserved

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DAGIN INTERNATIONAL SCHOOLS</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #321726,
+        #5A264F,
+        #B97A95
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Fade-in Animation */
+.container{
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* School Logo */
+
+.logo{
+    width:300px;
+    margin-bottom:20px;
+}
+
+/* School Name */
+
+h1{
+    font-size:23px;
+    line-height:1.2;
+    margin-bottom:20px;
+
+    background:linear-gradient(
+        to right,
+        #FFFFFF,
+        #F8D7E6,
+        #D18BB3
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* Motto */
+
+p{
+    color:white;
+    font-size:14px;
+    margin-bottom:50px;
+    letter-spacing:2px;
+}
+
+/* Button */
+
+.button{
+    display:inline-block;
+    background:#F8D7E6;
+    color:#321726;
+    text-decoration:none;
+    padding:18px 55px;
+    font-size:15px;
+    font-weight:bold;
+    border-radius:50px;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.button:hover{
+    background:#E8B7CC;
+    transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="logo.png" class="logo" alt="School Logo">
+
+<h1>
+Welcome to<br>
+DAGIN INTERNATIONAL SCHOOL
+</h1>
+
+<p>
+Knowledge Applied Is Power
+</p>
+
+<a href="about.html" class="button">
+    Begin Your Journey
+</a>
+</div>
+
+</body>
+</html>
